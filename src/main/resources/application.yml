@@ -1,0 +1,9 @@
+
+server:
+  port: 8080
+
+pricing:
+  active: DISCOUNT
+
+payments:
+  enabled: PAYPAL,YAPE,PLIN
