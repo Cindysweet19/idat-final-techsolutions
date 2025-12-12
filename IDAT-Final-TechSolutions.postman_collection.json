@@ -1,0 +1,108 @@
+{
+  "info": {
+    "name": "IDAT Final TechSolutions APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Catalog - Iterator",
+      "item": [
+        {
+          "name": "List products",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/catalog?page=0&size=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "catalog"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "0"
+                },
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pricing - Strategy",
+      "item": [
+        {
+          "name": "List prices",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/pricing/products"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payments - Adapter",
+      "item": [
+        {
+          "name": "Pay with Yape",
+          "request": {
+            "method": "POST",
+            "url": "http://localhost:8080/api/payments/pay?gateway=YAPE&amount=150"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reports - Proxy",
+      "item": [
+        {
+          "name": "Report as Gerente",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/reports/1?role=GERENTE"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Inventory - Observer",
+      "item": [
+        {
+          "name": "Update stock (low)",
+          "request": {
+            "method": "PUT",
+            "url": "http://localhost:8080/api/inventory/1/stock/2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orders - Command + Memento",
+      "item": [
+        {
+          "name": "Apply discount",
+          "request": {
+            "method": "POST",
+            "url": "http://localhost:8080/api/orders/O1/discount/0.1"
+          }
+        },
+        {
+          "name": "Undo order",
+          "request": {
+            "method": "POST",
+            "url": "http://localhost:8080/api/orders/O1/undo"
+          }
+        }
+      ]
+    }
+  ]
+}
